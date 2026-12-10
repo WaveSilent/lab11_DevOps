@@ -1,14 +1,20 @@
+"""Simple HTTP server for DevOps laboratory."""
+
 import http.server
 import socketserver
 
 PORT = 8000
 
 
-class TestMe():
+class TestMe:
+    """Class for demonstrating unit tests."""
+
     def take_five(self):
-        return 4
+        """Return the number five."""
+        return 5
 
     def port(self):
+        """Return the server port."""
         return PORT
 
 
